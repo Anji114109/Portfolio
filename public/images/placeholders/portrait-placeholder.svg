@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <rect width="800" height="1000" fill="#EAE8E0"/>
+  <g opacity="0.5">
+    <path d="M0 160H800M0 320H800M0 480H800M0 640H800M0 800H800" stroke="#101D35" stroke-opacity="0.08" stroke-width="1"/>
+    <path d="M160 0V1000M320 0V1000M480 0V1000M640 0V1000" stroke="#101D35" stroke-opacity="0.08" stroke-width="1"/>
+  </g>
+  <circle cx="400" cy="430" r="190" stroke="#4169E1" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="6 8"/>
+  <circle cx="400" cy="430" r="130" stroke="#101D35" stroke-opacity="0.16" stroke-width="1"/>
+  <!-- Neutral architectural silhouette / avatar frame -->
+  <circle cx="400" cy="375" r="74" fill="#101D35" fill-opacity="0.08" stroke="#101D35" stroke-opacity="0.24" stroke-width="1.5"/>
+  <path d="M235 690C235 595 308 530 400 530C492 530 565 595 565 690" fill="#101D35" fill-opacity="0.06" stroke="#101D35" stroke-opacity="0.24" stroke-width="1.5"/>
+  <!-- Corner reticles -->
+  <path d="M48 84V48H84" stroke="#4169E1" stroke-width="2"/>
+  <path d="M752 84V48H716" stroke="#4169E1" stroke-width="2"/>
+  <path d="M48 916V952H84" stroke="#71D5C1" stroke-width="2"/>
+  <path d="M752 916V952H716" stroke="#71D5C1" stroke-width="2"/>
+  <!-- Subtle label -->
+  <rect x="240" y="790" width="320" height="44" rx="22" fill="#F5F4EF" stroke="#E5E9F0" stroke-width="1.5"/>
+  <text x="400" y="817" text-anchor="middle" fill="#536176" font-family="monospace" font-size="14" letter-spacing="1.5">PORTRAIT PLACEHOLDER</text>
+</svg>

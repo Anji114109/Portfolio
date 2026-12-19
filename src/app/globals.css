@@ -1,26 +1,150 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Core Palette Tokens */
+  --color-ivory: #F5F4EF;
+  --color-ivory-elevated: #FAF9F6;
+  --color-surface: #FFFFFF;
+  --color-navy: #101D35;
+  --color-navy-elevated: #172744;
+  --color-navy-deep: #0B1528;
+  --color-electric: #4169E1;
+  --color-electric-hover: #3156C8;
+  --color-mint: #71D5C1;
+  --color-border: #E5E9F0;
+  --color-border-dark: rgba(245, 244, 239, 0.14);
+  --color-text-primary: #101D35;
+  --color-text-secondary: #536176;
+  --color-text-on-dark: #F5F4EF;
+  --color-text-on-dark-muted: #A9B5C7;
+
+  /* Typography Scale Tokens */
+  --text-hero: clamp(2.5rem, 5.2vw, 4.75rem);
+  --text-h1: clamp(2.125rem, 4vw, 3.5rem);
+  --text-h2: clamp(1.75rem, 3vw, 2.5rem);
+  --text-h3: clamp(1.25rem, 1.8vw, 1.5rem);
+  --text-lead: clamp(1.0625rem, 1.35vw, 1.25rem);
+
+  /* Spacing & Layout Tokens */
+  --container-max: 78rem;
+  --section-py: clamp(4.5rem, 8vw, 7.5rem);
+  --radius-card: 1rem;
+  --radius-pill: 9999px;
+
+  /* Motion Tokens */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-ivory: var(--color-ivory);
+  --color-ivory-elevated: var(--color-ivory-elevated);
+  --color-surface: var(--color-surface);
+  --color-navy: var(--color-navy);
+  --color-navy-elevated: var(--color-navy-elevated);
+  --color-navy-deep: var(--color-navy-deep);
+  --color-electric: var(--color-electric);
+  --color-electric-hover: var(--color-electric-hover);
+  --color-mint: var(--color-mint);
+  --color-hairline: var(--color-border);
+  --color-hairline-dark: var(--color-border-dark);
+  --color-ink: var(--color-text-primary);
+  --color-muted: var(--color-text-secondary);
+  --color-ink-inverse: var(--color-text-on-dark);
+  --color-muted-inverse: var(--color-text-on-dark-muted);
+
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-ivory);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+::selection {
+  background-color: rgba(65, 105, 225, 0.18);
+  color: var(--color-navy);
+}
+
+/* Accessible visible focus rings */
+:focus-visible {
+  outline: 2px solid var(--color-electric);
+  outline-offset: 3px;
+}
+
+/* Editorial Typography Helpers */
+.type-hero {
+  font-family: var(--font-display);
+  font-size: var(--text-hero);
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+  font-weight: 700;
+}
+
+.type-h1 {
+  font-family: var(--font-display);
+  font-size: var(--text-h1);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  font-weight: 700;
+}
+
+.type-h2 {
+  font-family: var(--font-display);
+  font-size: var(--text-h2);
+  line-height: 1.14;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+
+.type-h3 {
+  font-family: var(--font-display);
+  font-size: var(--text-h3);
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  font-weight: 600;
+}
+
+.type-lead {
+  font-size: var(--text-lead);
+  line-height: 1.65;
+}
+
+/* Subtle architectural grid background */
+.pattern-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(16, 29, 53, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(16, 29, 53, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.pattern-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(245, 244, 239, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(245, 244, 239, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

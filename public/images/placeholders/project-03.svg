@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#14233E"/>
+  <rect x="140" y="110" width="920" height="530" rx="20" fill="#101D35" stroke="#F5F4EF" stroke-opacity="0.14" stroke-width="1.5"/>
+  <path d="M220 510C320 510 340 280 460 280C580 280 620 430 740 430C860 430 890 220 980 220" stroke="#71D5C1" stroke-width="3" stroke-linecap="round"/>
+  <path d="M220 510C330 470 380 390 480 390C580 390 640 310 760 310C880 310 920 350 980 290" stroke="#4169E1" stroke-width="2.5" stroke-dasharray="8 8" stroke-linecap="round"/>
+  <circle cx="460" cy="280" r="9" fill="#71D5C1"/>
+  <circle cx="740" cy="430" r="9" fill="#71D5C1"/>
+  <circle cx="980" cy="220" r="9" fill="#71D5C1"/>
+  <rect x="210" y="160" width="180" height="14" rx="7" fill="#F5F4EF" fill-opacity="0.24"/>
+  <rect x="210" y="190" width="110" height="10" rx="5" fill="#4169E1" fill-opacity="0.7"/>
+  <text x="600" y="688" text-anchor="middle" fill="#A9B5C7" font-family="monospace" font-size="14" letter-spacing="2">PROJECT VISUAL PLACEHOLDER — 03</text>
+</svg>

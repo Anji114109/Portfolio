@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#101D35"/>
+  <g opacity="0.18">
+    <path d="M0 125H1200M0 250H1200M0 375H1200M0 500H1200M0 625H1200" stroke="#F5F4EF" stroke-width="1"/>
+    <path d="M150 0V750M300 0V750M450 0V750M600 0V750M750 0V750M900 0V750M1050 0V750" stroke="#F5F4EF" stroke-width="1"/>
+  </g>
+  <rect x="120" y="110" width="960" height="530" rx="20" fill="#172744" stroke="#4169E1" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="160" y="152" width="240" height="446" rx="12" fill="#101D35" stroke="#F5F4EF" stroke-opacity="0.12"/>
+  <rect x="432" y="152" width="608" height="210" rx="12" fill="#101D35" stroke="#F5F4EF" stroke-opacity="0.12"/>
+  <rect x="432" y="388" width="290" height="210" rx="12" fill="#101D35" stroke="#71D5C1" stroke-opacity="0.3"/>
+  <rect x="750" y="388" width="290" height="210" rx="12" fill="#101D35" stroke="#4169E1" stroke-opacity="0.4"/>
+  <circle cx="545" cy="257" r="46" stroke="#4169E1" stroke-width="2"/>
+  <circle cx="736" cy="257" r="46" stroke="#71D5C1" stroke-width="2"/>
+  <circle cx="927" cy="257" r="46" stroke="#F5F4EF" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M591 257H690M782 257H881" stroke="#4169E1" stroke-width="2" stroke-dasharray="6 6"/>
+  <rect x="192" y="190" width="120" height="14" rx="7" fill="#4169E1" fill-opacity="0.65"/>
+  <rect x="192" y="228" width="168" height="10" rx="5" fill="#F5F4EF" fill-opacity="0.22"/>
+  <rect x="192" y="252" width="144" height="10" rx="5" fill="#F5F4EF" fill-opacity="0.15"/>
+  <rect x="192" y="276" width="156" height="10" rx="5" fill="#F5F4EF" fill-opacity="0.15"/>
+  <text x="600" y="688" text-anchor="middle" fill="#A9B5C7" font-family="monospace" font-size="14" letter-spacing="2">PROJECT VISUAL PLACEHOLDER — 01</text>
+</svg>

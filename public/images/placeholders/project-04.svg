@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#EAE8E0"/>
+  <rect x="130" y="110" width="940" height="530" rx="20" fill="#FAF9F6" stroke="#E5E9F0" stroke-width="2"/>
+  <rect x="190" y="180" width="240" height="390" rx="14" fill="#101D35"/>
+  <rect x="470" y="180" width="260" height="180" rx="14" fill="#FFFFFF" stroke="#E5E9F0" stroke-width="1.5"/>
+  <rect x="760" y="180" width="250" height="180" rx="14" fill="#FFFFFF" stroke="#4169E1" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="470" y="390" width="540" height="180" rx="14" fill="#FFFFFF" stroke="#E5E9F0" stroke-width="1.5"/>
+  <rect x="225" y="220" width="110" height="12" rx="6" fill="#71D5C1"/>
+  <rect x="225" y="254" width="170" height="10" rx="5" fill="#F5F4EF" fill-opacity="0.25"/>
+  <rect x="225" y="278" width="145" height="10" rx="5" fill="#F5F4EF" fill-opacity="0.18"/>
+  <rect x="510" y="445" width="460" height="16" rx="8" fill="#101D35" fill-opacity="0.12"/>
+  <rect x="510" y="480" width="320" height="12" rx="6" fill="#4169E1" fill-opacity="0.35"/>
+  <text x="600" y="685" text-anchor="middle" fill="#536176" font-family="monospace" font-size="14" letter-spacing="2">PROJECT VISUAL PLACEHOLDER — 04</text>
+</svg>
